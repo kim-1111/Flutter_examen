@@ -31,12 +31,7 @@ class ListPage extends StatelessWidget {
                   title: Text('Elemento $index: ${_items[index]}'),
                   trailing: const Icon(Icons.chevron_right),
                   onTap: () {
-                    Navigator.push(
-                      context,
-                      MaterialPageRoute(
-                        builder: (_) => Home(),
-                      ),
-                    );
+                    Navigator.pushNamed(context, '/detail');
                   },
                 );
               },
